@@ -1,0 +1,34 @@
+{
+  "MEL": {
+    "name": "Melanoma",
+    "description": "A serious form of skin cancer that develops from melanocytes. Early detection is critical."
+  },
+  "NV": {
+    "name": "Melanocytic Nevi",
+    "description": "Common benign moles that appear as small, dark brown spots caused by clusters of pigmented cells."
+  },
+  "BCC": {
+    "name": "Basal Cell Carcinoma",
+    "description": "The most common type of skin cancer. Rarely spreads but requires treatment."
+  },
+  "AK": {
+    "name": "Actinic Keratosis",
+    "description": "A rough, scaly patch caused by years of sun exposure. Can progress to skin cancer."
+  },
+  "BKL": {
+    "name": "Benign Keratosis",
+    "description": "Non-cancerous skin growths including seborrheic keratoses and solar lentigines."
+  },
+  "DF": {
+    "name": "Dermatofibroma",
+    "description": "A common benign skin growth that often appears on the legs as a small, firm bump."
+  },
+  "VASC": {
+    "name": "Vascular Lesions",
+    "description": "Abnormalities of blood vessels including angiomas, angiokeratomas, and pyogenic granulomas."
+  },
+  "SCC": {
+    "name": "Squamous Cell Carcinoma",
+    "description": "The second most common skin cancer, developing in the flat cells of the outer skin layer."
+  }
+}
