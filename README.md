@@ -1,36 +1,42 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# SkinSight 🔬
 
-## Getting Started
+A skin disease classifier built to learn transfer learning and class imbalance handling.
 
-First, run the development server:
+**Live Demo:** https://skinsight-ash007.vercel.app/
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+---
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## What it does
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Upload a photo of a skin condition and get an AI prediction across 8 disease classes: Melanoma, Melanocytic Nevi, Basal Cell Carcinoma, Actinic Keratosis, Benign Keratosis, Dermatofibroma, Vascular Lesions, and Squamous Cell Carcinoma.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+> ⚠️ This is a learning project. Do not use for medical decisions. Always consult a dermatologist.
 
-## Learn More
+---
 
-To learn more about Next.js, take a look at the following resources:
+## Tech Stack
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+**Model**
+- EfficientNet-B3 fine-tuned on ISIC 2019 dataset (25k images, 8 classes)
+- Trained with weighted loss to handle class imbalance
+- Exported to ONNX for inference
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+**Backend**
+- FastAPI served on Hugging Face Spaces
+- ONNX Runtime for inference
 
-## Deploy on Vercel
+**Frontend**
+- Next.js 15 + TypeScript + Tailwind CSS
+- Deployed on Vercel
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Model Performance
+
+| Metric | Score |
+|--------|-------|
+| Overall Accuracy | 77.7% |
+| Macro F1 | 0.70 |
+| Weighted AUC-ROC | ~0.97 |
+
+---
